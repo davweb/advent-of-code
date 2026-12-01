@@ -1,3 +1,12 @@
+[project]
+name = "advent-of-code"
+version = "0.0.1"
+requires-python = ">=3.15"
+dependencies = [
+    "numpy>=1.26",
+    "regex",
+]
+
 [tool.autopep8]
 max_line_length = 120
 in-place = true
@@ -30,3 +39,11 @@ generated-members = "re.M"
 
 [tool.pytest.ini_options]
 addopts = "--doctest-modules"
+
+[dependency-groups]
+dev = [
+    "autopep8",
+    "pylint>=3",
+    "pytest",
+    "pytest-xdist",
+]
