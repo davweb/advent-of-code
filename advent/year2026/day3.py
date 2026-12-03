@@ -20,7 +20,7 @@ def part1(data):
     max_y = max(y for _, y in data)
     count = 0
 
-    for left, top in product(range(0, max_x), range(0, max_y)):
+    for left, top in product(range(max_x), range(max_y)):
         if (left, top) in data:
             max_size = min(max_x - left, max_y - top)
             for size in range(1, max_size + 1):
@@ -42,7 +42,7 @@ def part2(data):
     max_y = max(y for _, y in data)
     count = 0
 
-    for left, top in product(range(0, max_x), range(0, max_y)):
+    for left, top in product(range(max_x), range(max_y)):
         if (left, top) in data:
             for d1, d2 in product(range(1, max_x - left + 1), range(0, max_y - top + 1)):
                 if (left + d1, top + d2) in data \
