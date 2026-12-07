@@ -224,7 +224,7 @@ class Rectangle(Polygon):
 
 def part1(tiles):
     """
-    >>> part1(read_input('input/2025/day9-test.txt'))
+    >>> part1(read_input('input/2025/day9-sample.txt'))
     50
     >>> part1(read_input())
     4746238001
@@ -235,7 +235,7 @@ def part1(tiles):
 
 def part2(tiles):
     """
-    >>> part2(read_input('input/2025/day9-test.txt'))
+    >>> part2(read_input('input/2025/day9-sample.txt'))
     24
     >>> part2(read_input())
     1552139370
