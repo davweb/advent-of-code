@@ -62,18 +62,18 @@ def part1(data):
     raise ValueError()
 
 
-def part2(data):
-    """
-    >>> part2(read_input())
-    0
-    """
-
-    return 0
+# def part2(data):
+#     """
+#     >>> part2(read_input())
+#     0
+#     """
+#
+#     return 0
 
 
 def main():
     print(part1(read_input()))
-    print(part2(read_input()))
+    # print(part2(read_input()))
 
 
 if __name__ == "__main__":
